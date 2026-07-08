@@ -105,6 +105,15 @@ rather than just restating each project's individual report. In a
 real monthly run with more projects, the same synthesis step would scale
 directly: point it at a folder of weekly JSON outputs and it re-aggregates.
 
+## Weekly reporting -- covered
+
+The assignment's "sample weekly outputs for each project plan" deliverable
+is the `outputs/` folder: one JSON + one Markdown report per project
+(`Zycus_-_UniSan_..._health_2026-07-08.md` and
+`Zycus_-_Titan_..._health_2026-07-08.md`), representing what the agent
+produces on a given run. The optional weekly-schedule bonus is also
+implemented -- see the next section.
+
 ## Bonus: weekly schedule
 
 `.github/workflows/weekly-report.yml` runs `agent.py` every Monday morning
