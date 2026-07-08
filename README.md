@@ -138,7 +138,7 @@ keep the rest as-is. Equivalently, a local cron entry works:
 - Only two sample projects were available, so the "trend across projects"
   story in the deck is necessarily thin — the underlying rollup format is
   built to scale to a full portfolio without changes.
-## Questions uou can ask to the Agent
+## Questions you can ask to the Agent
 
 "Why is UniSan rated Red?"
 "What's the schedule variance on Titan?"
