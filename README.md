@@ -138,3 +138,13 @@ keep the rest as-is. Equivalently, a local cron entry works:
 - Only two sample projects were available, so the "trend across projects"
   story in the deck is necessarily thin — the underlying rollup format is
   built to scale to a full portfolio without changes.
+## Questions uou can ask to the Agent
+
+"Why is UniSan rated Red?"
+"What's the schedule variance on Titan?"
+"How many critical-path tasks are overdue?"
+"What does the source PM tool say vs. what your analysis says?"
+"What should I escalate first this week?"
+"Is Titan's sentiment trending positive or negative?"
+"What's the % complete vs. time elapsed for each project?"
+"Which dimension is dragging down UniSan's score the most?"
