@@ -31,6 +31,7 @@ from agent import analyze, enrich_with_llm, WEIGHTS, RAG_EMOJI
 # first (or it becomes visible to anyone who can see the repo).
 # =============================================================================
 OPENROUTER_API_KEY = ""
+
 st.set_page_config(page_title="Project Health Agent", page_icon="\U0001F4CA", layout="wide")
 
 RAG_COLOR = {"Red": "#C0392B", "Amber": "#D98E04", "Green": "#1E8449"}
@@ -353,7 +354,9 @@ if not all_results:
 st.header("Portfolio Overview")
 df = pd.DataFrame([
     {
-        "Project": r.project_name, "PM": r.project_manager, "RAG": r.rag, "Score": r.composite_score,
+        "Project": r.project_name, "PM": r.project_manager,
+        "RAG": f"{RAG_EMOJI.get(r.rag, '')} {r.rag}",
+        "Score": r.composite_score,
         "% Complete": f"{r.metrics['pct_complete']*100:.0f}%" if r.metrics["pct_complete"] is not None else "n/a",
         "Overdue tasks": r.metrics["overdue_incomplete_count"],
         "Critical overdue": r.metrics["critical_overdue_count"],
@@ -361,15 +364,9 @@ df = pd.DataFrame([
     for r in all_results
 ])
 
+st.dataframe(df, use_container_width=True, hide_index=True)
 
-def highlight_rag(val):
-    color = RAG_COLOR.get(val, "")
-    return f"background-color:{color};color:white;font-weight:600;" if color else ""
-
-
-st.dataframe(df.style.applymap(highlight_rag, subset=["RAG"]), use_container_width=True, hide_index=True)
-
-counts = df["RAG"].value_counts()
+counts = df["RAG"].apply(lambda v: v.split(" ")[-1]).value_counts()
 c1, c2, c3 = st.columns(3)
 c1.metric("\U0001F534 Red", int(counts.get("Red", 0)))
 c2.metric("\U0001F7E0 Amber", int(counts.get("Amber", 0)))
