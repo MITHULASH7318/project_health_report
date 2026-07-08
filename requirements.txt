@@ -1,0 +1,5 @@
+openpyxl>=3.1
+anthropic>=0.25.0   # optional: one of two LLM backends for the app's chat Q&A (Anthropic)
+requests>=2.31      # optional: the other LLM backend (OpenRouter) uses this directly, no SDK needed
+streamlit>=1.35
+pandas>=2.0

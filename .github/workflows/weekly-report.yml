@@ -1,0 +1,31 @@
+name: Weekly Project Health Report
+
+on:
+  schedule:
+    # Every Monday at 06:00 UTC
+    - cron: "0 6 * * 1"
+  workflow_dispatch: {}   # allow manual trigger from the Actions tab
+
+jobs:
+  run-agent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run health agent
+        # ANTHROPIC_API_KEY is optional -- add it as a repo secret and
+        # append --use-llm below if you want sharpened narratives.
+        run: python agent.py "sample_data/*.xlsx" --outdir outputs
+
+      - name: Upload reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: project-health-reports-${{ github.run_number }}
+          path: outputs/

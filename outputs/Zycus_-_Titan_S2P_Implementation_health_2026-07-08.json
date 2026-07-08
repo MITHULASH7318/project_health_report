@@ -1,0 +1,85 @@
+{
+  "project_name": "Zycus - Titan S2P Implementation",
+  "project_manager": "Aftab Hashambhai",
+  "source_file": "S2P_Project.xlsx",
+  "report_date": "2026-07-08",
+  "rag": "Amber",
+  "composite_score": 70.0,
+  "scores": {
+    "schedule_adherence": 64.2,
+    "milestone_health": 85.8,
+    "blockers_risk": 65.7,
+    "stakeholder_sentiment": 60.0,
+    "burn_proxy": 81.8
+  },
+  "metrics": {
+    "total_tasks": 493,
+    "status_counts": {
+      "In Progress": 22,
+      "Completed": 262,
+      "Not Applicable": 9,
+      "On Hold": 3,
+      "Not Started": 197
+    },
+    "pct_complete": 0.71,
+    "pct_time_elapsed": 0.5858310626702997,
+    "schedule_gap": 0.12416893732970025,
+    "health_counts": {
+      "Red": 25,
+      "Yellow": 2,
+      "Green": 465,
+      "Other": 0
+    },
+    "pct_red_tasks": 0.0508130081300813,
+    "pct_yellow_tasks": 0.0040650406504065045,
+    "at_risk_flagged": 4,
+    "on_hold_flagged": 3,
+    "critical_task_count": 15,
+    "overdue_incomplete_count": 22,
+    "critical_overdue_count": 0,
+    "avg_variance_days": -23.9,
+    "slipping_tasks_count": 18,
+    "comment_count": 9,
+    "sentiment_ratio": 0.6,
+    "sentiment_hits": [
+      [
+        "Due to parallel phase 1 activities onsite workshop dates are impacted",
+        "negative",
+        "impact"
+      ],
+      [
+        "OTK to provde Sample for processing further with Design conclusion however the complete data will be providd by or before July 10",
+        "positive",
+        "complete"
+      ],
+      [
+        "JDE mapping is pending only",
+        "negative",
+        "pending"
+      ],
+      [
+        "JDE field mapping remain to complete for PO outbound & GR Inbound @vinayaka.soratoor@zycus.com",
+        "positive",
+        "complete"
+      ],
+      [
+        "@aftab.hashambhai@zycus.com  Need to have these on calendar, as a outcome of workshop mapping will be complete, OTK will have time till this date to review and make any changes",
+        "positive",
+        "complete"
+      ]
+    ],
+    "project_start": "2025-12-05",
+    "project_end": "2026-12-07",
+    "source_schedule_health": "Green",
+    "source_project_stage": "Configuration and Build phase",
+    "source_at_risk": "High"
+  },
+  "reasons": [
+    "Stakeholder Sentiment scored 60.0/100 (weight 15%).",
+    "Schedule Adherence scored 64.2/100 (weight 35%)."
+  ],
+  "data_quality_notes": [
+    "Project Name missing from Summary sheet; used first task row name as fallback."
+  ],
+  "narrative": "**Zycus - Titan S2P Implementation** is currently rated **Amber** (composite health score 70/100). The project has completed 71% of scope against roughly 59% of the planned timeline elapsed -- it is running ahead of pace. 22 task(s) are past their planned end date and not yet complete. 4 task(s) are explicitly flagged at risk and 3 are on hold. Stakeholder commentary (9 notes reviewed) reads as broadly mixed. Key drivers: Stakeholder Sentiment scored 60.0/100 (weight 15%). Schedule Adherence scored 64.2/100 (weight 35%)."
+}
